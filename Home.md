@@ -19,7 +19,7 @@ Your information is equally secure here as it is on any website. In fact, it's p
 
 ### Since people can see your code, aren't you afraid that they might steal it?
 
-FictionDock is licensed under [the GNU Affero license](http://www.gnu.org/licenses/why-affero-gpl.en.html). Essentially, this means that anybody who tries to steal our code must release their changes under the exact same license. In this way, we make sure that our code is shared and not stolen.
+Fiction Dock is licensed under [the GNU Affero license](http://www.gnu.org/licenses/why-affero-gpl.en.html). Essentially, this means that anybody who tries to steal our code must release their changes under the exact same license. In this way, we make sure that our code is shared and not stolen.
 
 
 ### I don't like your editor, can I use another one?
