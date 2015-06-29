@@ -35,7 +35,7 @@ Yes! Because Fiction Dock uses Markdown, writing your stories using other applic
 There are also some great general-purpose text editors available for free that come with Markdown support, such as:
 
 * [Sublime Text](http://www.sublimetext.com/3), **Free** for Windows, OS X, and Linux, note that Sublime Text 3 is the recommended version, and that you will get occasional notifications asking you to upgrade, but other than that it's completely free to use for forever.
-* [Atom by GitHub](https://atom.io/), **Free** for Windows, OS X, and Linux
+* [Atom by GitHub](https://atom.io/), **Free** for Windows, OS X, and Linux.
 
 
 ### Why can't I upload cover art for my stories?
