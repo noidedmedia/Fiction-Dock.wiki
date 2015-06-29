@@ -38,7 +38,15 @@ There are also some great general-purpose text editors available for free that c
 * [Atom by GitHub](https://atom.io/), for Windows, OS X, and Linux
 
 
-### Where can I put a real-life person? They need to be in a franchise
+### Why can't I upload cover art for my stories?
+
+This isn't an option for two main reasons:
+
+1. We don't have the money to pay for hosting of lots of high-res images right now while still offering Fiction Dock for free.
+2. We don't want to have writers who produce great content be ignored because they don't have artistic abilities, money to pay an artist, or an artist friend willing to make cover art for them. We want the top stories on Fiction Dock to be there based on merit, not because they have the prettiest cover art.
+
+
+### Where can I put a real-life person? They need to be in a franchise.
 
 You are not allowed to write stories about real-life characters for legal reasons. We could get sued for you "using their image".
 
