@@ -12,7 +12,7 @@ Fiction Dock is a better place for fan fiction, with all the features you'd expe
 
 ### People can see the source code of your website. Doesn't that make it easier for my info to get stolen?
 
-Security is not tied to the visibility of the code. In fact, some of the most secure projects in the world (like FreeBSD, Linux, and GNU Privacy Guard) are open-source.
+Security is not tied to the visibility of the code. In fact, some of the most secure projects in the world (like FreeBSD, Linux, and GNU Privacy Guard) are open source.
 
 Your information is equally secure here as it is on any website. In fact, it's probably more secure, since more people can look for security-related bugs and submit fixes for them.
 
@@ -20,6 +20,22 @@ Your information is equally secure here as it is on any website. In fact, it's p
 ### Since people can see your code, aren't you afraid that they might steal it?
 
 FictionDock is licensed under [the GNU Affero license](http://www.gnu.org/licenses/why-affero-gpl.en.html). Essentially, this means that anybody who tries to steal our code must release their changes under the exact same license. In this way, we make sure that our code is shared and not stolen.
+
+
+### I don't like your editor, can I use another one?
+
+Yes! Because Fiction Dock uses Markdown, writing your stories using other applications or websites is easy. Some of our recommended editors are:
+
+* [Letterspace](https://programmerbird.com/letterspace/) - **$10** for the OS X app, **$5** for the iOS app. Can be synced over iCloud, great Markdown editor.
+* [Dillinger](http://dillinger.io/) - **Free** web editor.
+* [MarkdownPad](http://markdownpad.com/) - **Free** editor for Windows.
+* [MacDown](http://macdown.uranusjr.com/) - **Free** and open source Markdown editor for OS X.
+* [Minimalist Markdown Editor](https://chrome.google.com/webstore/detail/minimalist-markdown-edito/pghodfjepegmciihfhdipmimghiakcjf) - **Free** Chrome app, also available as a website for [other browsers](http://markdown.pioul.fr/).
+
+There are also some great general-purpose text editors available for free that come with Markdown support, such as:
+
+* [Sublime Text](http://www.sublimetext.com/3), for Windows, OS X, and Linux, note that Sublime Text 3 is the recommended version, and that you will get occasional notifications asking you to upgrade, but other than that it's completely free to use for forever.
+* [Atom by GitHub](https://atom.io/), for Windows, OS X, and Linux
 
 
 ### Where can I put a real-life person? They need to be in a franchise
