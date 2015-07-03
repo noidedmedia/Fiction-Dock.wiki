@@ -36,7 +36,8 @@ There are also some great general-purpose text editors available for free that c
 
 * [Sublime Text](http://www.sublimetext.com/3), **Free** for Windows, OS X, and Linux, note that Sublime Text 3 is the recommended version, and that you will get occasional notifications asking you to upgrade, but other than that it's completely free to use for forever.
 * [Atom by GitHub](https://atom.io/), **Free** for Windows, OS X, and Linux.
-
+* [VIM: Vi IMproved](http://www.vim.org/), a [**Free Software**](http://www.gnu.org/philosophy/free-sw.en.html) editor for a whole slew of platforms. Please note that this editor is not for beginners and is made with power users in mind. 
+* [Emacs](https://www.gnu.org/software/emacs/), a [**Free Software**](http://www.gnu.org/philosophy/free-sw.en.html) editor for a whole slew of platforms. Please note that this editor is not for beginners and is made with power users in mind. 
 
 ### Why can't I upload cover art for my stories?
 
