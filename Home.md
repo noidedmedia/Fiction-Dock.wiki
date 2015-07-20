@@ -39,6 +39,9 @@ There are also some great general-purpose text editors available for free that c
 * [VIM: Vi IMproved](http://www.vim.org/), a [**Free Software**](http://www.gnu.org/philosophy/free-sw.en.html) editor for a whole slew of platforms. Please note that this editor is not for beginners and is made with power users in mind. 
 * [Emacs](https://www.gnu.org/software/emacs/), a [**Free Software**](http://www.gnu.org/philosophy/free-sw.en.html) editor for a whole slew of platforms. Please note that this editor is not for beginners and is made with power users in mind. 
 
+### How to Markdown?
+[Markdown Cheat Sheet](https://beegit.com/markdown-cheat-sheet)
+
 ### Why can't I upload cover art for my stories?
 
 This isn't an option for two main reasons:
